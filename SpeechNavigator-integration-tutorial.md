@@ -59,7 +59,7 @@ private async void callback2(object sender, SpeechRecognitionResult e)
     //your code here
 }
 
-//do not forget to install commands during normal launch
+//initialize SpeechNavigator during launch
 protected override async void OnLaunched(LaunchActivatedEventArgs e)
 {
     //get file with VCD commands
