@@ -5,7 +5,7 @@ In this tutorial we are going to show you how to integrate your UWP app with voi
 1. If you don't have enough examples, please refer to [commands](https://github.com/limo1996/PiStudio/blob/master/PiStudio.Win10/Voice/PiStudioNavigatorVoiceCommands.xml) that are used in our SpeechNavigator.
 
 #### Step2 - Install VCD file into SpeechNavigator
-Second step in integration is to create SpeechNavigator with specific language and commands. 
+Second step in integration is to create SpeechNavigator with specific language and commands. <br>
 *Note: Just CommandSet thats value of xml:lang attribute matches the provided language is installed.*
 ```cs
 //get file with VCD commands
