@@ -15,7 +15,7 @@ var navigatorCommandsFile = await StorageFile.GetFileFromPathAsync(navigatorComm
 var navigator = await SpeechNavigator.Create(navigatorCommandsFile, new Windows.Globalization.Language("en-us"));
 //Set listening timeouts. Default value is 5 seconds.
 navigator.Timeouts.InitialSilenceTimeout = new TimeSpan(0, 0, 10);
-
+```
 #### Step3 
 After successful installation we need to attach actions to commands. We will do it by calling SetAction method. First argument specifies command set, where is command located, second one our targeted command and third one callback to the action that will be performed after successful recognition. <br>
 Here is full example including previous step:
